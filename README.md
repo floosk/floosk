@@ -5,9 +5,9 @@
   </a>
 
   <p>
-    <a href="https://floosk.dev/info"><b>Website ↗</b></a>
+    <a href="https://floosk.dev/int/info"><b>Website ↗</b></a>
     &nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://floosk.dev/contact"><b>✉ Contact</b></a>
+    <a href="https://floosk.dev/int/contact"><b>✉ Contact</b></a>
   </p>
 
 ---
