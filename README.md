@@ -16,7 +16,7 @@
 
   <p width="520">
     I'm Emil! <br>
-    Text
+    This page ist still being worked on, more on that soon.
   </p>
 
 ---
@@ -25,7 +25,7 @@
 
   <p width="520">
     Ich bin Emil! <br>
-    Text
+    Diese Seite wird gerade noch bearbeitet, kommt aber bald was!
   </p>
 
 </div>
