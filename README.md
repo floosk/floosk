@@ -12,19 +12,19 @@
 
 ---
 
-  <h3>Hey there!</h3>
+  <h3>HL</h3>
 
   <p width="520">
-    I'm Emil! <br>
+    MT <br>
     This page ist still being worked on, more on that soon.
   </p>
 
 ---
 
-  <h3>Moin!</h3>
+  <h3>HL</h3>
 
   <p width="520">
-    Ich bin Emil! <br>
+    MT <br>
     Diese Seite wird gerade noch bearbeitet, kommt aber bald was!
   </p>
 
