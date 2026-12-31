@@ -23,7 +23,8 @@ I'm currently at the beginning of my career in IT and excited for what comes nex
 - I love Open Source and community-driven projects, and seeing how they evolve.
 
 #### Currently Working On
-- **My own Website & Tech Blog** – Nearly everyone starts with one, and I'm really excited to see how it turns out. *More on that soon!*
+- **My own Website & Tech Blog** – Nearly everyone starts with one, and I'm really excited to see how it turns out.  
+  *More on that soon!*
 
 #### Interests & Focus
 - IT & General Tech
